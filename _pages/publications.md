@@ -11,6 +11,16 @@ experimental data. If not, feel free to ask by email.
 
 ## 2026
 
+- **Augusto B. Corrêa**, Luckeciano C. Melo, André G. Pereira and Levi H. S. Lelis.\
+ [Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning](../assets/pdf/correa-et-al-arxiv2026b.pdf).\
+arXiv:2612.36734, 2026. \
+[(arXiv)](https://arxiv.org/abs/2612.36734)
+
+- **Augusto B. Corrêa**, Alexander Tuisov, Alexander Shleyfman and André G. Pereira.\
+ [Can LLMs Plan Without PDDL Post-Training?](../assets/pdf/correa-et-al-arxiv2026a.pdf).\
+arXiv:2612.25471, 2026. \
+[(arXiv)](https://arxiv.org/abs/2612.25471)
+
 - André G. Pereira, **Augusto B. Corrêa**, Felipe Meneguzzi and Jendrik Seipp.\
  [LeanPlan: Optimal Planning with LLM-Generated Heuristics and Admissibility Proofs](https://arxiv.org/abs/2610.08246).\
 arXiv:2610.08246, 2026. \
