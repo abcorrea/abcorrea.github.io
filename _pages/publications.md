@@ -9,13 +9,12 @@ nav: true
 Most papers contain a Zenodo link containing the source code and sometimes the
 experimental data. If not, feel free to ask by email.
 
-## 2027
+## 2026
 
 - **Augusto B. Corrêa**, André G. Pereira and Jendrik Seipp.\
  [Automating Planning Research with AI Agents](../assets/pdf/correa-et-al-arxiv2027.pdf).\
-Preprint, 2027.
-
-## 2026
+arXiv:2612.48240, 2026. \
+[(arXiv)](https://arxiv.org/abs/2612.48240)
 
 - **Augusto B. Corrêa**, Luckeciano C. Melo, André G. Pereira and Levi H. S. Lelis.\
  [Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning](../assets/pdf/correa-et-al-arxiv2026b.pdf).\
